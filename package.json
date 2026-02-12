@@ -1,0 +1,34 @@
+{
+  "name": "opencode-cyberpunk",
+  "version": "0.1.0",
+  "description": "Cyberpunk 2077 visual post-processing effects for OpenCode TUI",
+  "type": "module",
+  "main": "src/index.ts",
+  "module": "src/index.ts",
+  "types": "src/index.ts",
+  "files": ["src", "themes", "README.md", "LICENSE"],
+  "keywords": [
+    "opencode",
+    "opentui",
+    "cyberpunk",
+    "post-processing",
+    "terminal",
+    "tui",
+    "effects",
+    "scanlines",
+    "glitch",
+    "crt"
+  ],
+  "author": "0xCaso",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0xCaso/opencode-cyberpunk"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}
