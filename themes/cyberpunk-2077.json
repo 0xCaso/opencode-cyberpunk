@@ -1,40 +1,40 @@
 {
   "$schema": "https://opencode.ai/theme.json",
   "defs": {
-    "bg": "#0a0a12",
-    "bgPanel": "#0f0f1a",
-    "bgElement": "#1a1a2e",
-    "fg": "#e0e0ff",
-    "fgMuted": "#4a4a6a",
-    "cyan": "#00f0ff",
-    "yellow": "#fcee09",
-    "magenta": "#ff2a6d",
-    "pink": "#ff6bb5",
-    "green": "#05d9a6",
-    "orange": "#ff9e3b",
-    "red": "#ff003c",
-    "blue": "#1e90ff",
-    "purple": "#bd00ff",
-    "darkCyan": "#007a82",
-    "darkMagenta": "#8a1545",
-    "darkBlue": "#0d1b2a",
-    "cursor": "#00f0ff",
-    "border": "#1a1a3e",
-    "borderActive": "#00f0ff",
-    "borderSubtle": "#12122a"
+    "bg": "#050507",
+    "bgPanel": "#0C0209",
+    "bgElement": "#1A0A12",
+    "fg": "#FFC400",
+    "fgMuted": "#8A6B20",
+    "cyan": "#00F0FF",
+    "yellow": "#FFC400",
+    "amber": "#FFB000",
+    "magenta": "#FF003C",
+    "pink": "#FF4070",
+    "green": "#00FF66",
+    "orange": "#FF6B00",
+    "red": "#FF003C",
+    "blue": "#00D8FF",
+    "purple": "#BD00FF",
+    "deepRed": "#B00020",
+    "darkRed": "#1A0008",
+    "cursor": "#FFC400",
+    "border": "#2A0010",
+    "borderActive": "#FF003C",
+    "borderSubtle": "#180008"
   },
   "theme": {
     "primary": {
-      "dark": "cyan",
-      "light": "cyan"
-    },
-    "secondary": {
       "dark": "yellow",
       "light": "yellow"
     },
-    "accent": {
+    "secondary": {
       "dark": "magenta",
       "light": "magenta"
+    },
+    "accent": {
+      "dark": "cyan",
+      "light": "cyan"
     },
     "error": {
       "dark": "red",
@@ -109,12 +109,12 @@
       "light": "pink"
     },
     "diffAddedBg": {
-      "dark": "#0a1f1a",
-      "light": "#0a1f1a"
+      "dark": "#08140A",
+      "light": "#08140A"
     },
     "diffRemovedBg": {
-      "dark": "#1f0a14",
-      "light": "#1f0a14"
+      "dark": "#1A0008",
+      "light": "#1A0008"
     },
     "diffContextBg": {
       "dark": "bgPanel",
@@ -125,68 +125,68 @@
       "light": "fgMuted"
     },
     "diffAddedLineNumberBg": {
-      "dark": "#0a1f1a",
-      "light": "#0a1f1a"
+      "dark": "#08140A",
+      "light": "#08140A"
     },
     "diffRemovedLineNumberBg": {
-      "dark": "#1f0a14",
-      "light": "#1f0a14"
+      "dark": "#1A0008",
+      "light": "#1A0008"
     },
     "markdownText": {
       "dark": "fg",
       "light": "fg"
     },
     "markdownHeading": {
-      "dark": "cyan",
-      "light": "cyan"
+      "dark": "magenta",
+      "light": "magenta"
     },
     "markdownLink": {
-      "dark": "yellow",
-      "light": "yellow"
+      "dark": "cyan",
+      "light": "cyan"
     },
     "markdownLinkText": {
       "dark": "green",
       "light": "green"
     },
     "markdownCode": {
-      "dark": "magenta",
-      "light": "magenta"
+      "dark": "cyan",
+      "light": "cyan"
     },
     "markdownBlockQuote": {
       "dark": "fgMuted",
       "light": "fgMuted"
     },
     "markdownEmph": {
-      "dark": "pink",
-      "light": "pink"
+      "dark": "amber",
+      "light": "amber"
     },
     "markdownStrong": {
-      "dark": "yellow",
-      "light": "yellow"
-    },
-    "markdownHorizontalRule": {
-      "dark": "fgMuted",
-      "light": "fgMuted"
-    },
-    "markdownListItem": {
-      "dark": "cyan",
-      "light": "cyan"
-    },
-    "markdownListEnumeration": {
       "dark": "magenta",
       "light": "magenta"
     },
+    "markdownHorizontalRule": {
+      "dark": "deepRed",
+      "light": "deepRed"
+    },
+    "markdownListItem": {
+      "dark": "magenta",
+      "light": "magenta"
+    },
+    "markdownListEnumeration": {
+      "dark": "cyan",
+      "light": "cyan"
+    },
     "markdownImage": {
-      "dark": "yellow",
-      "light": "yellow"
+      "dark": "cyan",
+      "light": "cyan"
     },
     "markdownImageText": {
       "dark": "green",
       "light": "green"
     },
     "markdownCodeBlock": {
-      "dark": "fg",
-      "light": "fg"
+      "dark": "amber",
+      "light": "amber"
     },
     "syntaxComment": {
       "dark": "fgMuted",
@@ -205,8 +205,8 @@
       "light": "green"
     },
     "syntaxString": {
-      "dark": "yellow",
-      "light": "yellow"
+      "dark": "amber",
+      "light": "amber"
     },
     "syntaxNumber": {
       "dark": "orange",
